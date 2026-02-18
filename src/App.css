@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== BABY PINK BACKGROUND ===== */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(270deg, #ffd6e8, #ffc2dd, #ffb3d9);
+  background-size: 600% 600%;
+  animation: pinkMove 10s ease infinite;
+  overflow: hidden;
+  position: relative;
+}
+
+@keyframes pinkMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Soft Glitter */
+body::before {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background-image: radial-gradient(white 1px, transparent 1px);
+  background-size: 25px 25px;
+  opacity: 0.2;
+  animation: sparkle 5s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes sparkle {
+  from { transform: translateY(0); }
+  to { transform: translateY(-25px); }
+}
+
+/* ===== HOME ===== */
+.home {
+  display: flex;
+  gap: 30px;
+  position: relative;
+  z-index: 2;
+}
+
+.home button {
+  padding: 14px 35px;
+  font-size: 18px;
+  border-radius: 30px;
+  border: none;
+  background: white;
+  color: #ff69b4;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.home button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #ffb6d9;
+}
+
+/* ===== OVERLAY ===== */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(6px);
+  background: rgba(255, 182, 217, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 3;
+}
+
+/* ===== MODAL ===== */
+.modal {
+  background: rgba(255, 255, 255, 0.4);
+  padding: 35px;
+  width: 340px;
+  border-radius: 25px;
+  text-align: center;
+  backdrop-filter: blur(15px);
+  color: #d63384;
+  z-index: 4;
+}
+
+.modal input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+}
+
+/* Buttons */
+.actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.actions button {
+  width: 48%;
+  padding: 10px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  background: white;
+  color: #ff69b4;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.actions button:hover {
+  box-shadow: 0 0 10px #ffb6d9;
+}
+
+/* ===== DASHBOARD ===== */
+.dashboard {
+  text-align: center;
+  color: white;
+  position: relative;
+  z-index: 5;
+}
+
+.dashboard-cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin: 25px 0;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.5);
+  padding: 25px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  min-width: 150px;
+  color: #d63384;
+  font-weight: 500;
+}
+
+.logout-btn {
+  padding: 12px 30px;
+  border-radius: 25px;
+  border: none;
+  background: white;
+  color: #ff69b4;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #ffb6d9;
+}
